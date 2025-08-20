@@ -1,0 +1,426 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\models\\specialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\models\\specialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\migrations\\20250819161940_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\migrations\\20250819161940_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\viewmodels\\patientupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\viewmodels\\patientupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\viewmodels\\patientcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\viewmodels\\patientcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\services\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\services\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\repositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\repositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\clinicappointmentsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\clinicappointmentsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|c:\\users\\acer\\source\\repos\\clinicappointmentsystem\\clinicappointmentsystem\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE01FB6A-B07B-4201-83EA-E3C1A9EADF7B}|ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj|solutionrelative:clinicappointmentsystem\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\.gitignore",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\.gitignore",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\.gitignore",
+              "RelativeToolTip": "ClinicAppointmentSystem\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-20T04:26:26.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T16:37:30.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:35:45.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Program.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:02:45.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:01:47.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD0AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T16:40:03.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvx0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T16:43:29.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Patients\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Views\\Patients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Patients\\Index.cshtml",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Views\\Patients\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T16:06:14.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T16:42:53.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\appsettings.json",
+              "RelativeToolTip": "ClinicAppointmentSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T16:04:33.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Repositories\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:56:00.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Specialization.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Specialization.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Models\\Specialization.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Specialization.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Models\\Specialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:54:32.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250819161940_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Migrations\\20250819161940_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Migrations\\20250819161940_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Migrations\\20250819161940_InitialCreate.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Migrations\\20250819161940_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:19:40.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:50:50.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:13:42.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PatientUpdateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\ViewModels\\PatientUpdateViewModel.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\ViewModels\\PatientUpdateViewModel.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\ViewModels\\PatientUpdateViewModel.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\ViewModels\\PatientUpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:59:10.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:55:17.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PatientCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\ViewModels\\PatientCreateViewModel.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\ViewModels\\PatientCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\ViewModels\\PatientCreateViewModel.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\ViewModels\\PatientCreateViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:58:26.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Services\\PatientService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\PatientService.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Services\\PatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:57:54.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\IPatientService.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Services\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Services\\IPatientService.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Services\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:57:40.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Repositories\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Repositories\\IPatientRepository.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Repositories\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:12:41.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Doctor.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:53:17.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Appointment.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:53:47.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClinicAppointmentSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj",
+              "RelativeToolTip": "ClinicAppointmentSystem\\ClinicAppointmentSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-19T15:47:46.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "ClinicAppointmentSystem\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\ClinicAppointmentSystem\\ClinicAppointmentSystem\\Models\\Patient.cs",
+              "RelativeToolTip": "ClinicAppointmentSystem\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:52:45.62Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
